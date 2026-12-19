@@ -1,0 +1,175 @@
+iso,country,cheapest_method,cheapest_usd,cheapest_days_min,cheapest_days_max,fastest_method,fastest_usd,fastest_days_min,fastest_days_max,customs_fee_possible,data_date,source,site_page
+AL,Albania,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/albania
+DZ,Algeria,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#dz
+AD,Andorra,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ad
+AO,Angola,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ao
+AG,Antigua and Barbuda,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/antigua-and-barbuda
+AR,Argentina,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ar
+AM,Armenia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#am
+AW,Aruba,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#aw
+AU,Australia,Standard mail,17.99,18,21,Express,71.54,11,14,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/australia
+AT,Austria,Standard mail,9.32,15,18,Express,47.84,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#at
+AZ,Azerbaijan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/azerbaijan
+BS,Bahamas,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bahamas
+BH,Bahrain,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bahrain
+BD,Bangladesh,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bangladesh
+BB,Barbados,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/barbados
+BE,Belgium,Standard mail,9.32,15,18,Express,47.84,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#be
+BZ,Belize,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/belize
+BJ,Benin,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#bj
+BM,Bermuda,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bermuda
+BO,Bolivia,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#bo
+BA,Bosnia and Herzegovina,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bosnia-and-herzegovina
+BW,Botswana,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/botswana
+BR,Brazil,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#br
+VG,British Virgin Islands,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/british-virgin-islands
+BN,Brunei,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/brunei
+BG,Bulgaria,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/bulgaria
+KH,Cambodia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/cambodia
+CM,Cameroon,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cm
+CA,Canada,Standard mail,12.42,7,10,Express,30.71,5,8,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/canada
+CV,Cape Verde,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cv
+KY,Cayman Islands,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/cayman-islands
+CL,Chile,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cl
+CN,China,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cn
+CO,Colombia,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#co
+CR,Costa Rica,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cr
+HR,Croatia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/croatia
+CW,Curaçao,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cw
+CY,Cyprus,Standard mail,12.79,19,22,Express,75.68,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/cyprus
+CZ,Czechia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#cz
+CI,Côte d’Ivoire,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ci
+DK,Denmark,Standard mail,9.32,15,18,Express,47.84,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#dk
+DJ,Djibouti,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#dj
+DM,Dominica,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/dominica
+DO,Dominican Republic,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#do
+EC,Ecuador,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ec
+EG,Egypt,Expedited,41.19,12,15,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/egypt
+SV,El Salvador,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#sv
+EE,Estonia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/estonia
+SZ,Eswatini,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/eswatini
+ET,Ethiopia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/ethiopia
+FO,Faroe Islands,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#fo
+FJ,Fiji,Expedited,41.19,12,15,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/fiji
+FI,Finland,Standard mail,9.32,17,20,Express,53.84,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#fi
+FR,France,Standard mail,10.13,11,14,Express,21.32,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#fr
+GF,French Guiana,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#gf
+PF,French Polynesia,Expedited,41.19,12,15,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#pf
+GA,Gabon,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ga
+GM,Gambia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/gambia
+GE,Georgia,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ge
+DE,Germany,Standard mail,7.04,15,18,Express,52.35,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#de
+GH,Ghana,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/ghana
+GI,Gibraltar,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/gibraltar
+GR,Greece,Standard mail,9.32,17,20,Express,47.84,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#gr
+GL,Greenland,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#gl
+GD,Grenada,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/grenada
+GP,Guadeloupe,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#gp
+GT,Guatemala,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#gt
+GG,Guernsey,Standard mail,5.22,7,10,Express,12.12,5,8,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/guernsey
+GY,Guyana,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/guyana
+HN,Honduras,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#hn
+HK,Hong Kong,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/hong-kong
+HU,Hungary,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/hungary
+IS,Iceland,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/iceland
+IN,India,Standard mail,4.74,9,11,Express,8.74,6,8,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/india
+ID,Indonesia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/indonesia
+IQ,Iraq,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/iraq
+IE,Ireland,Standard mail,11.56,16,19,Express,47.84,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/ireland
+IM,Isle of Man,Standard mail,5.22,6,9,Express,12.12,4,7,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/isle-of-man
+IL,Israel,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/israel
+IT,Italy,Standard mail,8.45,17,20,Express,71.73,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#it
+JM,Jamaica,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/jamaica
+JP,Japan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#jp
+JE,Jersey,Standard mail,5.22,7,10,Express,12.12,5,8,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/jersey
+JO,Jordan,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/jordan
+KZ,Kazakhstan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#kz
+KE,Kenya,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/kenya
+KW,Kuwait,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/kuwait
+KG,Kyrgyzstan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#kg
+LA,Laos,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/laos
+LV,Latvia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/latvia
+LB,Lebanon,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/lebanon
+LS,Lesotho,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/lesotho
+LY,Libya,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/libya
+LI,Liechtenstein,Standard mail,10.28,15,18,Express,53.84,8,11,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#li
+LT,Lithuania,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/lithuania
+LU,Luxembourg,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#lu
+MO,Macao,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/macao
+MG,Madagascar,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#mg
+MW,Malawi,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/malawi
+MY,Malaysia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/malaysia
+MV,Maldives,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/maldives
+MT,Malta,Standard mail,12.79,19,22,Express,75.68,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/malta
+MQ,Martinique,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#mq
+MU,Mauritius,Expedited,41.19,12,15,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/mauritius
+YT,Mayotte,Standard mail,19.64,18,21,Standard mail,19.64,18,21,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#yt
+MX,Mexico,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#mx
+MD,Moldova,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#md
+MC,Monaco,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#mc
+MN,Mongolia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/mongolia
+ME,Montenegro,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/montenegro
+MA,Morocco,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ma
+MZ,Mozambique,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#mz
+NA,Namibia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/namibia
+NP,Nepal,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/nepal
+NL,Netherlands,Standard mail,7.91,15,18,Express,67.90,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#nl
+NC,New Caledonia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#nc
+NZ,New Zealand,Standard mail,17.99,18,21,Express,71.54,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/new-zealand
+NI,Nicaragua,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ni
+NG,Nigeria,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/nigeria
+MK,North Macedonia,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/north-macedonia
+NO,Norway,Standard mail,12.79,17,20,Express,53.09,9,12,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#no
+OM,Oman,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/oman
+PK,Pakistan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/pakistan
+PA,Panama,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#pa
+PG,Papua New Guinea,Expedited,41.19,12,15,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/papua-new-guinea
+PY,Paraguay,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#py
+PE,Peru,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#pe
+PH,Philippines,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/philippines
+PL,Poland,Standard mail,9.32,16,19,Express,47.84,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#pl
+PT,Portugal,Standard mail,9.32,16,19,Express,53.84,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#pt
+PR,Puerto Rico,Standard mail,9.19,14,17,Express,60.09,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/puerto-rico
+QA,Qatar,Express,68.79,11,14,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/qatar
+RO,Romania,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ro
+RW,Rwanda,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/rwanda
+RE,Réunion,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#re
+KN,Saint Kitts and Nevis,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/saint-kitts-and-nevis
+LC,Saint Lucia,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/saint-lucia
+VC,Saint Vincent and the Grenadines,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/saint-vincent-and-the-grenadines
+WS,Samoa,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/samoa
+SM,San Marino,Standard mail,11.24,19,22,Express,59.84,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#sm
+SA,Saudi Arabia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/saudi-arabia
+SN,Senegal,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#sn
+RS,Serbia,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/serbia
+SC,Seychelles,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/seychelles
+SG,Singapore,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/singapore
+SX,Sint Maarten,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/sint-maarten
+SK,Slovakia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/slovakia
+SI,Slovenia,Standard mail,11.24,19,22,Express,59.84,10,13,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/slovenia
+ZA,South Africa,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/south-africa
+KR,South Korea,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#kr
+ES,Spain,Standard mail,8.87,13,16,Express,70.43,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#es
+LK,Sri Lanka,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/sri-lanka
+SE,Sweden,Standard mail,9.32,17,20,Express,47.84,9,12,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#se
+CH,Switzerland,Standard mail,10.28,15,18,Express,53.84,8,11,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#ch
+TW,Taiwan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/taiwan
+TZ,Tanzania,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/tanzania
+TH,Thailand,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#th
+TG,Togo,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#tg
+TO,Tonga,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/tonga
+TT,Trinidad and Tobago,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/trinidad-and-tobago
+TN,Tunisia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#tn
+TR,Turkey,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#tr
+TC,Turks and Caicos Islands,Standard mail,19.69,18,21,Express,55.69,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/turks-and-caicos-islands
+UG,Uganda,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/uganda
+AE,United Arab Emirates,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/united-arab-emirates
+GB,United Kingdom,Standard mail,5.22,7,10,Express,12.12,5,8,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/united-kingdom
+US,United States,Standard mail,5.69,14,17,Express,35.74,8,11,false,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/united-states
+UY,Uruguay,Standard mail,19.64,18,21,Express,80.39,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#uy
+UZ,Uzbekistan,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#uz
+VU,Vanuatu,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/vanuatu
+VA,Vatican City,Standard mail,12.79,19,22,Express,75.68,10,13,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery#va
+VN,Vietnam,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/vietnam
+ZM,Zambia,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/zambia
+ZW,Zimbabwe,Standard mail,19.64,18,21,Express,68.79,11,14,true,2026-12-16,"SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",https://skazka.ai/us/delivery/zimbabwe

@@ -1,0 +1,3492 @@
+{
+  "name": "personalized-book-shipping-data",
+  "description": "Price and time to ship a printed personalized children's book (hardcover, 8.5x8.5 in, 48 pages, 1 copy) from SkazkaAI to 174 countries.",
+  "publisher": "SkazkaAI (https://skazka.ai)",
+  "license": "CC-BY-4.0",
+  "currency": "USD",
+  "data_date": "2026-12-16",
+  "days_meaning": "business days, printing and delivery together, counted from the moment the book is sent to print",
+  "not_included": "taxes; local customs or import fees on the recipient; softcover is not listed separately (see README)",
+  "records": [
+    {
+      "iso": "AL",
+      "country": "Albania",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/albania"
+    },
+    {
+      "iso": "DZ",
+      "country": "Algeria",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#dz"
+    },
+    {
+      "iso": "AD",
+      "country": "Andorra",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ad"
+    },
+    {
+      "iso": "AO",
+      "country": "Angola",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ao"
+    },
+    {
+      "iso": "AG",
+      "country": "Antigua and Barbuda",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/antigua-and-barbuda"
+    },
+    {
+      "iso": "AR",
+      "country": "Argentina",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ar"
+    },
+    {
+      "iso": "AM",
+      "country": "Armenia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#am"
+    },
+    {
+      "iso": "AW",
+      "country": "Aruba",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#aw"
+    },
+    {
+      "iso": "AU",
+      "country": "Australia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 17.99,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 71.54,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/australia"
+    },
+    {
+      "iso": "AT",
+      "country": "Austria",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#at"
+    },
+    {
+      "iso": "AZ",
+      "country": "Azerbaijan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/azerbaijan"
+    },
+    {
+      "iso": "BS",
+      "country": "Bahamas",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bahamas"
+    },
+    {
+      "iso": "BH",
+      "country": "Bahrain",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bahrain"
+    },
+    {
+      "iso": "BD",
+      "country": "Bangladesh",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bangladesh"
+    },
+    {
+      "iso": "BB",
+      "country": "Barbados",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/barbados"
+    },
+    {
+      "iso": "BE",
+      "country": "Belgium",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#be"
+    },
+    {
+      "iso": "BZ",
+      "country": "Belize",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/belize"
+    },
+    {
+      "iso": "BJ",
+      "country": "Benin",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#bj"
+    },
+    {
+      "iso": "BM",
+      "country": "Bermuda",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bermuda"
+    },
+    {
+      "iso": "BO",
+      "country": "Bolivia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#bo"
+    },
+    {
+      "iso": "BA",
+      "country": "Bosnia and Herzegovina",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bosnia-and-herzegovina"
+    },
+    {
+      "iso": "BW",
+      "country": "Botswana",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/botswana"
+    },
+    {
+      "iso": "BR",
+      "country": "Brazil",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#br"
+    },
+    {
+      "iso": "VG",
+      "country": "British Virgin Islands",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/british-virgin-islands"
+    },
+    {
+      "iso": "BN",
+      "country": "Brunei",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/brunei"
+    },
+    {
+      "iso": "BG",
+      "country": "Bulgaria",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/bulgaria"
+    },
+    {
+      "iso": "KH",
+      "country": "Cambodia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/cambodia"
+    },
+    {
+      "iso": "CM",
+      "country": "Cameroon",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cm"
+    },
+    {
+      "iso": "CA",
+      "country": "Canada",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.42,
+        "business_days_min": 7,
+        "business_days_max": 10
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 30.71,
+        "business_days_min": 5,
+        "business_days_max": 8
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/canada"
+    },
+    {
+      "iso": "CV",
+      "country": "Cape Verde",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cv"
+    },
+    {
+      "iso": "KY",
+      "country": "Cayman Islands",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/cayman-islands"
+    },
+    {
+      "iso": "CL",
+      "country": "Chile",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cl"
+    },
+    {
+      "iso": "CN",
+      "country": "China",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cn"
+    },
+    {
+      "iso": "CO",
+      "country": "Colombia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#co"
+    },
+    {
+      "iso": "CR",
+      "country": "Costa Rica",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cr"
+    },
+    {
+      "iso": "HR",
+      "country": "Croatia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/croatia"
+    },
+    {
+      "iso": "CW",
+      "country": "Curaçao",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cw"
+    },
+    {
+      "iso": "CY",
+      "country": "Cyprus",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/cyprus"
+    },
+    {
+      "iso": "CZ",
+      "country": "Czechia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#cz"
+    },
+    {
+      "iso": "CI",
+      "country": "Côte d’Ivoire",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ci"
+    },
+    {
+      "iso": "DK",
+      "country": "Denmark",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#dk"
+    },
+    {
+      "iso": "DJ",
+      "country": "Djibouti",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#dj"
+    },
+    {
+      "iso": "DM",
+      "country": "Dominica",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/dominica"
+    },
+    {
+      "iso": "DO",
+      "country": "Dominican Republic",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#do"
+    },
+    {
+      "iso": "EC",
+      "country": "Ecuador",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ec"
+    },
+    {
+      "iso": "EG",
+      "country": "Egypt",
+      "cheapest": {
+        "method": "Expedited",
+        "price_usd": 41.19,
+        "business_days_min": 12,
+        "business_days_max": 15
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/egypt"
+    },
+    {
+      "iso": "SV",
+      "country": "El Salvador",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#sv"
+    },
+    {
+      "iso": "EE",
+      "country": "Estonia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/estonia"
+    },
+    {
+      "iso": "SZ",
+      "country": "Eswatini",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/eswatini"
+    },
+    {
+      "iso": "ET",
+      "country": "Ethiopia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/ethiopia"
+    },
+    {
+      "iso": "FO",
+      "country": "Faroe Islands",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#fo"
+    },
+    {
+      "iso": "FJ",
+      "country": "Fiji",
+      "cheapest": {
+        "method": "Expedited",
+        "price_usd": 41.19,
+        "business_days_min": 12,
+        "business_days_max": 15
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/fiji"
+    },
+    {
+      "iso": "FI",
+      "country": "Finland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 17,
+        "business_days_max": 20
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 53.84,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#fi"
+    },
+    {
+      "iso": "FR",
+      "country": "France",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 10.13,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 21.32,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#fr"
+    },
+    {
+      "iso": "GF",
+      "country": "French Guiana",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#gf"
+    },
+    {
+      "iso": "PF",
+      "country": "French Polynesia",
+      "cheapest": {
+        "method": "Expedited",
+        "price_usd": 41.19,
+        "business_days_min": 12,
+        "business_days_max": 15
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#pf"
+    },
+    {
+      "iso": "GA",
+      "country": "Gabon",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ga"
+    },
+    {
+      "iso": "GM",
+      "country": "Gambia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/gambia"
+    },
+    {
+      "iso": "GE",
+      "country": "Georgia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ge"
+    },
+    {
+      "iso": "DE",
+      "country": "Germany",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 7.04,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 52.35,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#de"
+    },
+    {
+      "iso": "GH",
+      "country": "Ghana",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/ghana"
+    },
+    {
+      "iso": "GI",
+      "country": "Gibraltar",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/gibraltar"
+    },
+    {
+      "iso": "GR",
+      "country": "Greece",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 17,
+        "business_days_max": 20
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#gr"
+    },
+    {
+      "iso": "GL",
+      "country": "Greenland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#gl"
+    },
+    {
+      "iso": "GD",
+      "country": "Grenada",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/grenada"
+    },
+    {
+      "iso": "GP",
+      "country": "Guadeloupe",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#gp"
+    },
+    {
+      "iso": "GT",
+      "country": "Guatemala",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#gt"
+    },
+    {
+      "iso": "GG",
+      "country": "Guernsey",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 5.22,
+        "business_days_min": 7,
+        "business_days_max": 10
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 12.12,
+        "business_days_min": 5,
+        "business_days_max": 8
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/guernsey"
+    },
+    {
+      "iso": "GY",
+      "country": "Guyana",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/guyana"
+    },
+    {
+      "iso": "HN",
+      "country": "Honduras",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#hn"
+    },
+    {
+      "iso": "HK",
+      "country": "Hong Kong",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/hong-kong"
+    },
+    {
+      "iso": "HU",
+      "country": "Hungary",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/hungary"
+    },
+    {
+      "iso": "IS",
+      "country": "Iceland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/iceland"
+    },
+    {
+      "iso": "IN",
+      "country": "India",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 4.74,
+        "business_days_min": 9,
+        "business_days_max": 11
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 8.74,
+        "business_days_min": 6,
+        "business_days_max": 8
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/india"
+    },
+    {
+      "iso": "ID",
+      "country": "Indonesia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/indonesia"
+    },
+    {
+      "iso": "IQ",
+      "country": "Iraq",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/iraq"
+    },
+    {
+      "iso": "IE",
+      "country": "Ireland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.56,
+        "business_days_min": 16,
+        "business_days_max": 19
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/ireland"
+    },
+    {
+      "iso": "IM",
+      "country": "Isle of Man",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 5.22,
+        "business_days_min": 6,
+        "business_days_max": 9
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 12.12,
+        "business_days_min": 4,
+        "business_days_max": 7
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/isle-of-man"
+    },
+    {
+      "iso": "IL",
+      "country": "Israel",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/israel"
+    },
+    {
+      "iso": "IT",
+      "country": "Italy",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 8.45,
+        "business_days_min": 17,
+        "business_days_max": 20
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 71.73,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#it"
+    },
+    {
+      "iso": "JM",
+      "country": "Jamaica",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/jamaica"
+    },
+    {
+      "iso": "JP",
+      "country": "Japan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#jp"
+    },
+    {
+      "iso": "JE",
+      "country": "Jersey",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 5.22,
+        "business_days_min": 7,
+        "business_days_max": 10
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 12.12,
+        "business_days_min": 5,
+        "business_days_max": 8
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/jersey"
+    },
+    {
+      "iso": "JO",
+      "country": "Jordan",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/jordan"
+    },
+    {
+      "iso": "KZ",
+      "country": "Kazakhstan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#kz"
+    },
+    {
+      "iso": "KE",
+      "country": "Kenya",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/kenya"
+    },
+    {
+      "iso": "KW",
+      "country": "Kuwait",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/kuwait"
+    },
+    {
+      "iso": "KG",
+      "country": "Kyrgyzstan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#kg"
+    },
+    {
+      "iso": "LA",
+      "country": "Laos",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/laos"
+    },
+    {
+      "iso": "LV",
+      "country": "Latvia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/latvia"
+    },
+    {
+      "iso": "LB",
+      "country": "Lebanon",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/lebanon"
+    },
+    {
+      "iso": "LS",
+      "country": "Lesotho",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/lesotho"
+    },
+    {
+      "iso": "LY",
+      "country": "Libya",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/libya"
+    },
+    {
+      "iso": "LI",
+      "country": "Liechtenstein",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 10.28,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 53.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#li"
+    },
+    {
+      "iso": "LT",
+      "country": "Lithuania",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/lithuania"
+    },
+    {
+      "iso": "LU",
+      "country": "Luxembourg",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#lu"
+    },
+    {
+      "iso": "MO",
+      "country": "Macao",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/macao"
+    },
+    {
+      "iso": "MG",
+      "country": "Madagascar",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#mg"
+    },
+    {
+      "iso": "MW",
+      "country": "Malawi",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/malawi"
+    },
+    {
+      "iso": "MY",
+      "country": "Malaysia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/malaysia"
+    },
+    {
+      "iso": "MV",
+      "country": "Maldives",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/maldives"
+    },
+    {
+      "iso": "MT",
+      "country": "Malta",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/malta"
+    },
+    {
+      "iso": "MQ",
+      "country": "Martinique",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#mq"
+    },
+    {
+      "iso": "MU",
+      "country": "Mauritius",
+      "cheapest": {
+        "method": "Expedited",
+        "price_usd": 41.19,
+        "business_days_min": 12,
+        "business_days_max": 15
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/mauritius"
+    },
+    {
+      "iso": "YT",
+      "country": "Mayotte",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#yt"
+    },
+    {
+      "iso": "MX",
+      "country": "Mexico",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#mx"
+    },
+    {
+      "iso": "MD",
+      "country": "Moldova",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#md"
+    },
+    {
+      "iso": "MC",
+      "country": "Monaco",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#mc"
+    },
+    {
+      "iso": "MN",
+      "country": "Mongolia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/mongolia"
+    },
+    {
+      "iso": "ME",
+      "country": "Montenegro",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/montenegro"
+    },
+    {
+      "iso": "MA",
+      "country": "Morocco",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ma"
+    },
+    {
+      "iso": "MZ",
+      "country": "Mozambique",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#mz"
+    },
+    {
+      "iso": "NA",
+      "country": "Namibia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/namibia"
+    },
+    {
+      "iso": "NP",
+      "country": "Nepal",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/nepal"
+    },
+    {
+      "iso": "NL",
+      "country": "Netherlands",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 7.91,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 67.9,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#nl"
+    },
+    {
+      "iso": "NC",
+      "country": "New Caledonia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#nc"
+    },
+    {
+      "iso": "NZ",
+      "country": "New Zealand",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 17.99,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 71.54,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/new-zealand"
+    },
+    {
+      "iso": "NI",
+      "country": "Nicaragua",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ni"
+    },
+    {
+      "iso": "NG",
+      "country": "Nigeria",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/nigeria"
+    },
+    {
+      "iso": "MK",
+      "country": "North Macedonia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/north-macedonia"
+    },
+    {
+      "iso": "NO",
+      "country": "Norway",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 17,
+        "business_days_max": 20
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 53.09,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#no"
+    },
+    {
+      "iso": "OM",
+      "country": "Oman",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/oman"
+    },
+    {
+      "iso": "PK",
+      "country": "Pakistan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/pakistan"
+    },
+    {
+      "iso": "PA",
+      "country": "Panama",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#pa"
+    },
+    {
+      "iso": "PG",
+      "country": "Papua New Guinea",
+      "cheapest": {
+        "method": "Expedited",
+        "price_usd": 41.19,
+        "business_days_min": 12,
+        "business_days_max": 15
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/papua-new-guinea"
+    },
+    {
+      "iso": "PY",
+      "country": "Paraguay",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#py"
+    },
+    {
+      "iso": "PE",
+      "country": "Peru",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#pe"
+    },
+    {
+      "iso": "PH",
+      "country": "Philippines",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/philippines"
+    },
+    {
+      "iso": "PL",
+      "country": "Poland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 16,
+        "business_days_max": 19
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#pl"
+    },
+    {
+      "iso": "PT",
+      "country": "Portugal",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 16,
+        "business_days_max": 19
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 53.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#pt"
+    },
+    {
+      "iso": "PR",
+      "country": "Puerto Rico",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.19,
+        "business_days_min": 14,
+        "business_days_max": 17
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 60.09,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/puerto-rico"
+    },
+    {
+      "iso": "QA",
+      "country": "Qatar",
+      "cheapest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/qatar"
+    },
+    {
+      "iso": "RO",
+      "country": "Romania",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ro"
+    },
+    {
+      "iso": "RW",
+      "country": "Rwanda",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/rwanda"
+    },
+    {
+      "iso": "RE",
+      "country": "Réunion",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#re"
+    },
+    {
+      "iso": "KN",
+      "country": "Saint Kitts and Nevis",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/saint-kitts-and-nevis"
+    },
+    {
+      "iso": "LC",
+      "country": "Saint Lucia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/saint-lucia"
+    },
+    {
+      "iso": "VC",
+      "country": "Saint Vincent and the Grenadines",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/saint-vincent-and-the-grenadines"
+    },
+    {
+      "iso": "WS",
+      "country": "Samoa",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/samoa"
+    },
+    {
+      "iso": "SM",
+      "country": "San Marino",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#sm"
+    },
+    {
+      "iso": "SA",
+      "country": "Saudi Arabia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/saudi-arabia"
+    },
+    {
+      "iso": "SN",
+      "country": "Senegal",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#sn"
+    },
+    {
+      "iso": "RS",
+      "country": "Serbia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/serbia"
+    },
+    {
+      "iso": "SC",
+      "country": "Seychelles",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/seychelles"
+    },
+    {
+      "iso": "SG",
+      "country": "Singapore",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/singapore"
+    },
+    {
+      "iso": "SX",
+      "country": "Sint Maarten",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/sint-maarten"
+    },
+    {
+      "iso": "SK",
+      "country": "Slovakia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/slovakia"
+    },
+    {
+      "iso": "SI",
+      "country": "Slovenia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 11.24,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 59.84,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/slovenia"
+    },
+    {
+      "iso": "ZA",
+      "country": "South Africa",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/south-africa"
+    },
+    {
+      "iso": "KR",
+      "country": "South Korea",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#kr"
+    },
+    {
+      "iso": "ES",
+      "country": "Spain",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 8.87,
+        "business_days_min": 13,
+        "business_days_max": 16
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 70.43,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#es"
+    },
+    {
+      "iso": "LK",
+      "country": "Sri Lanka",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/sri-lanka"
+    },
+    {
+      "iso": "SE",
+      "country": "Sweden",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 9.32,
+        "business_days_min": 17,
+        "business_days_max": 20
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 47.84,
+        "business_days_min": 9,
+        "business_days_max": 12
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#se"
+    },
+    {
+      "iso": "CH",
+      "country": "Switzerland",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 10.28,
+        "business_days_min": 15,
+        "business_days_max": 18
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 53.84,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#ch"
+    },
+    {
+      "iso": "TW",
+      "country": "Taiwan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/taiwan"
+    },
+    {
+      "iso": "TZ",
+      "country": "Tanzania",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/tanzania"
+    },
+    {
+      "iso": "TH",
+      "country": "Thailand",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#th"
+    },
+    {
+      "iso": "TG",
+      "country": "Togo",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#tg"
+    },
+    {
+      "iso": "TO",
+      "country": "Tonga",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/tonga"
+    },
+    {
+      "iso": "TT",
+      "country": "Trinidad and Tobago",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/trinidad-and-tobago"
+    },
+    {
+      "iso": "TN",
+      "country": "Tunisia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#tn"
+    },
+    {
+      "iso": "TR",
+      "country": "Turkey",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#tr"
+    },
+    {
+      "iso": "TC",
+      "country": "Turks and Caicos Islands",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.69,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 55.69,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/turks-and-caicos-islands"
+    },
+    {
+      "iso": "UG",
+      "country": "Uganda",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/uganda"
+    },
+    {
+      "iso": "AE",
+      "country": "United Arab Emirates",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/united-arab-emirates"
+    },
+    {
+      "iso": "GB",
+      "country": "United Kingdom",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 5.22,
+        "business_days_min": 7,
+        "business_days_max": 10
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 12.12,
+        "business_days_min": 5,
+        "business_days_max": 8
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/united-kingdom"
+    },
+    {
+      "iso": "US",
+      "country": "United States",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 5.69,
+        "business_days_min": 14,
+        "business_days_max": 17
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 35.74,
+        "business_days_min": 8,
+        "business_days_max": 11
+      },
+      "customs_fee_possible": false,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/united-states"
+    },
+    {
+      "iso": "UY",
+      "country": "Uruguay",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 80.39,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#uy"
+    },
+    {
+      "iso": "UZ",
+      "country": "Uzbekistan",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#uz"
+    },
+    {
+      "iso": "VU",
+      "country": "Vanuatu",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/vanuatu"
+    },
+    {
+      "iso": "VA",
+      "country": "Vatican City",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 12.79,
+        "business_days_min": 19,
+        "business_days_max": 22
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 75.68,
+        "business_days_min": 10,
+        "business_days_max": 13
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery#va"
+    },
+    {
+      "iso": "VN",
+      "country": "Vietnam",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/vietnam"
+    },
+    {
+      "iso": "ZM",
+      "country": "Zambia",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/zambia"
+    },
+    {
+      "iso": "ZW",
+      "country": "Zimbabwe",
+      "cheapest": {
+        "method": "Standard mail",
+        "price_usd": 19.64,
+        "business_days_min": 18,
+        "business_days_max": 21
+      },
+      "fastest": {
+        "method": "Express",
+        "price_usd": 68.79,
+        "business_days_min": 11,
+        "business_days_max": 14
+      },
+      "customs_fee_possible": true,
+      "data_date": "2026-12-16",
+      "source": "SkazkaAI shipping matrix (print partner shipping quotes), collected 2026-12-16",
+      "site_page": "https://skazka.ai/us/delivery/zimbabwe"
+    }
+  ]
+}
